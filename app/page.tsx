@@ -8,7 +8,7 @@ const person = {
   email: 'jiaruicao@kellogg.northwestern.edu',
   fields: ['Industrial Organization', 'Health Economics', 'Labor Economics'],
   bio: [
-    'Welcome! I am a Ph.D. candidate in economics.',
+    'Welcome! I am a Ph.D. candidate in economics. I am on the 2026-2027 job market.',
   ],
 };
 
