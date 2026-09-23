@@ -5,7 +5,7 @@ const person = {
   department: '',
   institution: 'Kellogg School of Management, Northwestern University',
   market: '2026-2027 Job Market Candidate',
-  email: 'jiaruicao@kellogg.northwestern.edu',
+  email: 'jiarui.cao@kellogg.northwestern.edu',
   fields: ['Industrial Organization', 'Health Economics', 'Labor Economics'],
   bio: [
     'Welcome! I am a Ph.D. candidate in economics. I am on the 2026-2027 job market.',
