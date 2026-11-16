@@ -24,7 +24,7 @@ const papers = [
       `Insurers use utilization management (UM), such as prior authorization and step therapy, to restrict access to high-cost prescription drugs. UM lets insurers rein in physicians who do not fully internalize drug costs, but it can override physicians' private information about which drugs suit which patients and burden them with administrative hassle. Because UM shifts demand, it also affects the prices insurers negotiate with manufacturers. I develop and estimate a structural model of physician learning and insurer–manufacturer bargaining for antidiabetic drugs in Medicare Part D. Physicians learn quickly about patient-specific drug effectiveness, so UM mainly deters prescriptions for marginal patients: it lowers realized patient–drug match value by only 0.15%, while physicians bear hassle costs on 4.6% of prescriptions. UM lowers total spending by 8.4%, and 42% of that comes from equilibrium prices: the threat of UM holds down negotiated prices for many drugs, even where it is not imposed. Physician-side frictions account for most of the gap from efficient drug allocation, but eliminating UM's administrative burden also requires addressing insurer-side factors such as limited bargaining power.`,
   },
   {
-    title: 'Hospital Mergers, Physician Allocation, and Matching Efficiency',
+    title: 'Hospital Mergers, Physician Reallocation, and Production Efficiency',
     status: 'Working Paper',
     coauthors: 'Jin Yang',
     pdfUrl: 'https://www.dropbox.com/scl/fi/m868ukyd3zqexq5acih19/physician_allocation_draft_latest.pdf?rlkey=lu1r0a7271vqhb88csisiqo2q&dl=0',
@@ -43,20 +43,17 @@ const papers = [
       {title: 'Visier Insights Report', url: 'https://www.dropbox.com/scl/fi/wn5iwb456ovvr5mke68ir/rep-IndividualContributorPenalty.pdf?rlkey=7xd6l1gx9sbuho25p92bra8vv&e=1&dl=0'}
     ],
     abstract:
-      `Firms often maintain dual career ladders for managers and individual contributors (ICs). Using personnel records from 43 medium-sized and large firms, we reconstruct complete reporting chains and organizational layers to document how these tracks are structured and compensated. We show that ICs are prevalent throughout the hierarchy but earn substantially less than managers in comparable positions, with the penalty increasing toward the top. To interpret these patterns, we develop and estimate a model of dual careers in which firms allocate workers across management and IC tracks subject to coordination and problem-solving frictions. The estimates reveal distinct firm types with respect to their hierarchy shape, degree of managerial specialization, and workforce composition that generate varying IC penalties and respond differently to organizational shocks. Motivated by the large pay gains associated with promotions from IC to manager roles, we then analyze the demographic composition of the IC workforce. While pay within each track does not significantly vary across demographic groups, women and minority workers are disproportionately represented on IC tracks, especially at higher ranks. Thus, assignment to IC and managerial tracks emerges as a key mechanism through which within-firm career inequality contributes to broader gender and racial pay gaps.`,
+      `Firms often maintain dual career ladders for managers and individual contributors (ICs). Using personnel records from 43 medium-sized and large firms, we reconstruct complete reporting chains and organizational layers to document how these tracks are structured and compensated. We show that ICs are prevalent throughout the hierarchy but earn substantially less than managers in comparable positions, with this IC pay gap increasing toward the top. To interpret these patterns, we develop and estimate a model of dual careers in which firms organize problem solving by allocating workers across management and IC tracks. The estimates reveal distinct firm types in terms of hierarchy shape, IC pay gaps, workforce composition, and the extent to which managers specialize in supervision rather than direct problem-solving. AI-motivated counterfactuals show that technological shocks have more divergent effects on IC and managerial careers in firms with more specialized managers. Given the large pay gains associated with transitions from IC to manager roles, we next analyze the demographic composition of the IC workforce. While the IC-manager pay gap does not significantly vary across demographic groups, women and minority workers are disproportionately represented on IC tracks, especially at higher ranks. Thus, assignment to IC and managerial tracks emerges as a key mechanism through which within-firm career inequality contributes to broader gender and racial pay gaps.`,
   },
-  
-];
-
-const workInProgress = [
   {
-    title: 'Dynamic Effects of Innovation Policy: Evidence from the U.S. Pharmaceutical Industry',
+    title: 'Rewarding Breakthroughs: Regulatory Incentives and Innovation Races in Pharmaceutical R&D',
+    status: 'Working Paper',
     coauthors: 'Amelia Yao',
     pdfUrl: 'https://www.dropbox.com/scl/fi/o3js9xcj34bn0q7u75zih/BTD_draft_latest.pdf?rlkey=e31tqdtba01xbz1rchiibfwh8&st=za4y6g3g&dl=0',
     presentations: [],
     coverage: [],
     abstract:
-      `Policies that reward being first can draw firms into innovation races but discourage the runners-up from developing competing products that could still be valuable. We study this trade-off using the FDA's Breakthrough Therapy Designation (BTD), introduced in 2012, which gives qualifying drug development programs intensive regulatory guidance, potentially faster development, and a valuable "breakthrough" label. Using development histories for more than 38,000 drug-indication-level projects, we first show that the introduction of BTD increased entry into eligible indications. In a stacked difference-in-differences design, we then find that incumbent projects become about 5 percentage points (roughly 10 percent) less likely to remain active after a competitor in the same indication receives BTD. A competitor's advancement to Phase 3, a comparable signal of clinical progress that carries no exclusive prize, has less of such discouraging effects, suggesting that incumbents respond to losing the first-mover prize rather than only to news about a rival's success. The discouragement is concentrated among projects that entered after 2012 and projects in Phase II, and it is weaker for projects sharing a mechanism or target with the winner. These patterns suggest that asymmetrically large rewards for first movers can have unintended consequences for their competitors, potentially generating congestion and wasteful development costs.`,
+      `How should a policy that rewards leading innovators be designed? The answer depends not only on how the reward affects its recipients, but also on how it changes the incentives of the projects competing with them. We study this question using the FDA’s Breakthrough Therapy Designation (BTD), which combines two features: certification, a public signal that a drug shows early evidence of substantial improvement over available therapy, and an asymmetric reward, regulatory support that advances the designated drug while reducing rivals’ chances of obtaining the same support. Using project-level data on U.S. drug development, we show that the prospect of BTD increased entry into eligible indications. After a competitor is designated, however, rival projects in the same indication become about 10% less likely to continue the development. Both features contribute to this response. A competitor’s advancement to Phase III, which signals clinical progress without a regulatory reward, produces no comparable decline, pointing to the asymmetric reward. Projects that share the designated drug’s target or mechanism of action respond more favorably, pointing to certification of a scientific approach. These findings highlight a central consideration for innovation policy design: the benefits of supporting promising projects must be weighed against how the reward shapes competing and follow-on research, and through which channel it does so.`,
   },
 ];
 
@@ -230,24 +227,6 @@ export default function Home() {
               <Presentations venues={paper.presentations} />
               <Coverage items={paper.coverage} />
               <PaperAbstract text={paper.abstract} />
-            </article>
-          ))}
-        </div>
-      </section>
-
-      <section className="mx-auto max-w-5xl border-t border-[#dddddd] px-5 py-10">
-        <h2 className="text-2xl font-semibold">Work in Progress</h2>
-        <div className="mt-7 space-y-8">
-          {workInProgress.map((project) => (
-            <article key={project.title}>
-              <h3 className="text-xl font-semibold">{project.title}</h3>
-              <Coauthors names={project.coauthors} />
-              <p className="mt-2 text-sm">
-                <PaperLink pdfUrl={project.pdfUrl} />
-              </p>
-              <Presentations venues={project.presentations} />
-              <Coverage items={project.coverage} />
-              <PaperAbstract text={project.abstract} />
             </article>
           ))}
         </div>
