@@ -17,7 +17,7 @@ const papers = [
     title: 'When Payers Intervene: Insurer Restrictions, Physician Expertise, and Cost Control',
     status: 'Job Market Paper',
     coauthors: '',
-    pdfUrl: '',
+    pdfUrl: 'https://www.dropbox.com/scl/fi/uhifjyc8plez2w1lpw8bl/JMP_Lydia_Cao_latest.pdf?rlkey=v1asc0yykizxib1nlbzbvjsu4&st=t3oaoqj6&dl=0',
     presentations: ['ASHEcon 2026'],
     coverage: [],
     abstract:
@@ -27,7 +27,7 @@ const papers = [
     title: 'Hospital Mergers, Physician Allocation, and Matching Efficiency',
     status: 'Working Paper',
     coauthors: 'Jin Yang',
-    pdfUrl: '',
+    pdfUrl: 'https://www.dropbox.com/scl/fi/m868ukyd3zqexq5acih19/physician_allocation_draft_latest.pdf?rlkey=lu1r0a7271vqhb88csisiqo2q&dl=0',
     presentations: ['ASHEcon 2026'],
     coverage: [],
     abstract:
@@ -52,7 +52,7 @@ const workInProgress = [
   {
     title: 'Dynamic Effects of Innovation Policy: Evidence from the U.S. Pharmaceutical Industry',
     coauthors: 'Amelia Yao',
-    pdfUrl: '',
+    pdfUrl: 'https://www.dropbox.com/scl/fi/o3js9xcj34bn0q7u75zih/BTD_draft_latest.pdf?rlkey=e31tqdtba01xbz1rchiibfwh8&st=za4y6g3g&dl=0',
     presentations: [],
     coverage: [],
     abstract:
