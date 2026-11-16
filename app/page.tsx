@@ -209,7 +209,7 @@ export default function Home() {
           </p>
 
           <p id="cv" className="mt-5">
-            CV: <TextLink href="#contact">link coming soon</TextLink>
+            CV: <TextLink href="https://www.dropbox.com/scl/fi/jjaxy87xkwy17inv2yut9/lydia_cao_cv.pdf?rlkey=avmdrfj3kkfyieiqfr3gjaoyd&dl=0">PDF</TextLink>
           </p>
         </div>
       </section>
