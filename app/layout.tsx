@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Script from 'next/script';
 import './globals.css';
 
 export const metadata: Metadata = {
@@ -16,6 +17,21 @@ export default function RootLayout({
     <html lang="en">
       <body>
         {children}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-H0PKM9XN8F"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-H0PKM9XN8F', {
+              allow_google_signals: false,
+              allow_ad_personalization_signals: false
+            });
+          `}
+        </Script>
         <script
           type="module"
           src="https://static.cloudflareinsights.com/beacon.min.js"
